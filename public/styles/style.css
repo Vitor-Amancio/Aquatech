@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.container {
+  width: 80%;
+  margin-left: 10%;
+}
+
+.header {
+  background-color: #000;
+  color: #fff;
+  border-bottom: 2px solid #5bc0be;
+  padding: 20px 0;
+  overflow: hidden;
+}
+
+.header .container {
+  display: block;
+}
+
+.header .titulo {
+  color: #5bc0be;
+  font-size: 26px;
+  font-weight: bold;
+  float: left;
+}
+
+.header .navbar {
+  list-style: none;
+  float: right;
+  margin-top: 5px;
+}
+
+.header .navbar li {
+  display: inline-block;
+  margin-left: 20px;
+  color: #888;
+}
+
+.header .navbar li a {
+  text-decoration: none;
+  color: #e0e0e0;
+  font-size: 14px;
+}
+
+.header .navbar li.agora a {
+  color: #f39c12;
+  font-weight: bold;
+}
+
+.header .navbar li a:hover {
+  color: #f39c12;
+}
+
+.banner {
+  background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+  background-size: cover;
+  background-position: center;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner p {
+  color: #fff;
+  font-size: 36px;
+  max-width: 350px;
+  line-height: 1.2;
+}
+
+.banner p span {
+  font-weight: bold;
+}
+
+.social {
+  padding: 60px 0;
+  background-color: #e6e6e6;
+  min-height: 300px;
+}
+
+.social .boxes {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.social .box {
+  width: 25%;
+}
+
+.social .box img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 15px;
+}
+
+.social .box h4 {
+  color: #eb1e5c;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.social .box p {
+  font-size: 12px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.login {
+  background-image: url('../assets/imgs/bg-jelly-fish-para_outras_pags.png');
+  background-size: cover;
+  background-position: center;
+  padding-top: 100px;
+  padding-bottom: 120px;
+}
+
+.card {
+  background-color: #e6e6e6;
+  padding: 40px;
+  border-radius: 10px;
+  width: 450px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.card h2 {
+  color: #eb1e5c;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 26px;
+}
+
+.formulario .campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.formulario .campo span {
+  color: #eb1e5c;
+  font-size: 13px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.formulario .campo input {
+  padding: 10px;
+  border: 1px solid #5bc0be;
+  border-radius: 5px;
+  outline: none;
+}
+
+.formulario .botao {
+  background-color: #eb1e5c;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  width: 140px;
+  display: block;
+  margin: 25px auto 0;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.formulario .botao:hover {
+  background-color: #c01347;
+}
+
+.footer {
+  background-color: #5bc0be;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.footer h4 {
+  font-weight: normal;
+  font-size: 14px;
+}
+
+.footer .version {
+  display: block;
+  font-size: 12px;
+  margin-top: 5px;
+}
